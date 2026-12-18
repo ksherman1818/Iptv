@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://githubusercontent.com"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/ksherman1818/Iptv/main/epg.xml" x-tvg-url="https://raw.githubusercontent.com/ksherman1818/Iptv/main/epg.xml"
 #EXTINF:-1 group-title="Movies" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" tvg-id="00sReplay.us@SD",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 #EXTINF:-1 group-title="Movies" tvg-logo="https://i.imgur.com/iSVnzR1.png" tvg-id="24HourFreeMovies.us@SD",24 Hour Free Movies (720p)
@@ -169,7 +169,7 @@ https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-id="ESPN.us@SD",ESPN (United States) (432p)
 http://tvsen7.aynascope.net/espn/index.m3u8
-#EXTINF:-1 group-title="Sports" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" tvg-id="ESPN.us@HD",ESPN (United States) HD (720p)
+#EXTINF:-1 group-title="Sports" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" tvg-id="ESPN.us@SD",ESPN (United States) HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/HiBrysh.png" tvg-id="ESPNU.us@HD",ESPNU HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
@@ -654,7 +654,7 @@ https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2
 https://hls.botflix.tv/kids/index.m3u8
 #EXTINF:-1 group-title="Cartoons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-id="CartoonNetwork.us@East",Cartoon Network (United States) [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
-#EXTINF:-1 group-title="Cartoons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-id="CartoonNetwork.us@HDEast",Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]
+#EXTINF:-1 group-title="Cartoons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-id="CartoonNetwork.us@East",Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 group-title="Cartoons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-id="CartoonNetwork.us@West",Cartoon Network (United States) West (1080p) [Geo-blocked]
 http://212.5.144.156:8080/cartoon/index.m3u8
