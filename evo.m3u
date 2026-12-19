@@ -721,3 +721,5 @@ https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 #EXTINF:-1 group-title="Comedy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" tvg-id="USANetwork.us@East",USA Network (720p)
 http://200.32.231.178/USA_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="Fox.us@KCPQ" group-title="General" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png",Fox (United States) KCPQ (1080p)
+https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
